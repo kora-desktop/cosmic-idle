@@ -1,3 +1,15 @@
+# [1.1.0](https://github.com/kora-desktop/cosmic-idle/compare/v1.0.0...v1.1.0) (2026-11-30)
+
+
+### Bug Fixes
+
+* **idle:** set the idle hint after five minutes without input ([d22a487](https://github.com/kora-desktop/cosmic-idle/commit/d22a487dff2d6686bf8720a7f9235e703e7bf7a0))
+
+
+### Features
+
+* **idle:** set logind's IdleHint while the screen is off for inactivity ([978b188](https://github.com/kora-desktop/cosmic-idle/commit/978b188fc0813ede8d13ece9343197b694745e77))
+
 # 1.0.0 (2026-10-29)
 
 
